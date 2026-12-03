@@ -1,4 +1,109 @@
+
 {
     "version": 1,
-    "programs": []
+    "programs": [
+        {
+            "id": "google_chrome",
+            "name": "Google Chrome",
+            "aliases": ["Google Chrome"],
+            "description": "Navega por Internet.",
+            "category": "Internet",
+            "winget_id": "Google.Chrome",
+            "selected_by_default": false
+        },
+        {
+            "id": "brave",
+            "name": "Brave",
+            "aliases": ["Brave", "Brave Browser"],
+            "description": "Navega por Internet bloqueando anuncios.",
+            "category": "Internet",
+            "winget_id": "Brave.Brave",
+            "selected_by_default": false
+        },
+        {
+            "id": "7zip",
+            "name": "7-Zip",
+            "aliases": ["7-Zip"],
+            "description": "Abre archivos comprimidos.",
+            "category": "Utilidades",
+            "winget_id": "7zip.7zip",
+            "selected_by_default": false
+        },
+        {
+            "id": "spotify",
+            "name": "Spotify",
+            "aliases": ["Spotify"],
+            "description": "Escucha música.",
+            "category": "Multimedia",
+            "winget_id": "Spotify.Spotify",
+            "selected_by_default": false
+        },
+        {
+            "id": "vlc",
+            "name": "VLC",
+            "aliases": ["VLC media player"],
+            "description": "Reproduce vídeos y música.",
+            "category": "Multimedia",
+            "winget_id": "VideoLAN.VLC",
+            "selected_by_default": false
+        },
+        {
+            "id": "libreoffice",
+            "name": "LibreOffice",
+            "aliases": ["LibreOffice"],
+            "description": "Crea documentos y hojas de cálculo.",
+            "category": "Oficina",
+            "winget_id": "TheDocumentFoundation.LibreOffice",
+            "selected_by_default": false
+        },
+        {
+            "id": "anydesk",
+            "name": "AnyDesk",
+            "aliases": ["AnyDesk"],
+            "description": "Permite recibir ayuda a distancia.",
+            "category": "Utilidades",
+            "winget_id": "AnyDesk.AnyDesk",
+            "selected_by_default": false
+        },
+        {
+            "id": "adobe_reader",
+            "name": "Adobe Acrobat Reader",
+            "aliases": [
+                "Adobe Acrobat Reader",
+                "Adobe Acrobat Reader DC",
+                "Adobe Reader"
+            ],
+            "description": "Abre y consulta archivos PDF.",
+            "category": "Oficina",
+            "winget_id": "Adobe.Acrobat.Reader.64-bit",
+            "selected_by_default": false
+        },
+        {
+            "id": "everything",
+            "name": "Everything",
+            "aliases": ["Everything"],
+            "description": "Encuentra archivos rápidamente.",
+            "category": "Utilidades",
+            "winget_id": "voidtools.Everything",
+            "selected_by_default": false
+        },
+        {
+            "id": "ticktick",
+            "name": "TickTick",
+            "aliases": ["TickTick"],
+            "description": "Organiza tareas, listas y recordatorios.",
+            "category": "Productividad",
+            "winget_id": "Appest.TickTick",
+            "selected_by_default": false
+        },
+        {
+            "id": "filee",
+            "name": "Filee",
+            "aliases": ["Filee"],
+            "description": "Convierte archivos desde Windows y el Explorador.",
+            "category": "Utilidades",
+            "winget_id": "KnifeLemon.Filee",
+            "selected_by_default": false
+        }
+    ]
 }
