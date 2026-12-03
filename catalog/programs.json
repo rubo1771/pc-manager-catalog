@@ -92,7 +92,7 @@
             "name": "TickTick",
             "aliases": ["TickTick"],
             "description": "Organiza tareas, listas y recordatorios.",
-            "category": "Productividad",
+            "category": "Oficina",
             "winget_id": "Appest.TickTick",
             "selected_by_default": false
         },
@@ -100,7 +100,7 @@
             "id": "filee",
             "name": "Filee",
             "aliases": ["Filee"],
-            "description": "Convierte archivos desde Windows y el Explorador.",
+            "description": "Convierte archivos desde el explorador de Windows.",
             "category": "Utilidades",
             "winget_id": "KnifeLemon.Filee",
             "selected_by_default": false
