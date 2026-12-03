@@ -71,7 +71,9 @@
             "aliases": [
                 "Adobe Acrobat Reader",
                 "Adobe Acrobat Reader DC",
-                "Adobe Reader"
+                "Adobe Reader",
+                "Adobe Acrobat",
+                "Adobe Acrobat (64-bit)"
             ],
             "description": "Abre y consulta archivos PDF.",
             "category": "Oficina",
