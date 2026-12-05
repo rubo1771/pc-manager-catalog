@@ -94,7 +94,7 @@
             "name": "WhatsApp",
             "aliases": ["WhatsApp", "WhatsApp Desktop"],
             "description": "Envía mensajes y realiza llamadas desde el ordenador.",
-            "category": "Internet",
+            "category": "Utilidades",
             "winget_id": "9NKSQGP7F2NH",
             "selected_by_default": false
         },
