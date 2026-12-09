@@ -8,7 +8,7 @@
             "aliases": ["Google Chrome"],
             "description": "Navega por Internet.",
             "category": "Internet",
-            "winget_id": "Google.Chrome",
+            "winget_id": "Google.Chrome.EXE",
             "selected_by_default": false
         },
         {
