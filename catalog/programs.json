@@ -99,15 +99,6 @@
             "selected_by_default": false
         },
         {
-            "id": "ticktick",
-            "name": "TickTick",
-            "aliases": ["TickTick"],
-            "description": "Organiza tareas, listas y recordatorios.",
-            "category": "Oficina",
-            "winget_id": "Appest.TickTick",
-            "selected_by_default": false
-        },
-        {
             "id": "filee",
             "name": "Filee",
             "aliases": ["Filee"],
